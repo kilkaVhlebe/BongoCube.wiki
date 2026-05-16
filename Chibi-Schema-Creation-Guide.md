@@ -1,5 +1,3 @@
-# Chibi Schema Creation Guide
-
 ## What is a Chibi Schema?
 
 A chibi schema allows you to create unique shapes of chibi figures from a player's skin. You decide what shape your chibi will be and which parts of the skin it will be composed of.
